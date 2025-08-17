@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List | Jagan</title>
+  <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="logo">JaganToDo</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#todo">Tasks</a></li>
+      </ul>
+    </nav>
+    <h1 class="main-title">My To-Do List</h1>
+    <p class="subtitle">Stay organized and productive</p>
+  </header>
+
+  <section id="todo" class="todo-section">
+    <div class="todo-container">
+      <form id="taskForm" autocomplete="off">
+        <label class="sr-only" for="taskInput">Add Task</label>
+        <input type="text" id="taskInput" placeholder="Enter a new task..." />
+        <button type="submit">Add</button>
+      </form>
+      <div class="todo-toolbar">
+        <span id="tasksCount">0 tasks</span>
+        <button id="clearTasks" title="Clear All Tasks">Clear All</button>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="taskMessage"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jagan | Stay Productive!</p>
+  </footer>
+
+  <script src="todo.js"></script>
+</body>
+</html>
